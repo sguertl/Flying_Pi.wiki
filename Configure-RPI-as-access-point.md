@@ -1,4 +1,4 @@
-A Raspberry Pi Zero W can be configured as an access point providing a wireless LAN with the following steps. If you are not root, you have to give your user rights with this command:
+A Raspberry Pi Zero W can be configured as an access point with the BCM43438 single-chip providing a wireless LAN with the following steps. If you are not root, you have to give your user rights with this command:
 ```
 sudo chmod 777 <dir_or_file>
 ```
