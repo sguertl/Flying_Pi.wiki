@@ -1,5 +1,3 @@
-# Flying Pi
-
 Flying Pi is a project for piloting a Raspberry Pi Zero W on a LARIX drone with a smartphone.
 
 ### Smartphone app
