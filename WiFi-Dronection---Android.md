@@ -1,4 +1,3 @@
-# WiFi Dronection - Android
 WiFiDronection has two main functionalities:
 + Piloting a LARIX drone with a Raspberry Pi Zero W on it.
 + Visualizing data which was sent by the LARIX drone during a flight.
